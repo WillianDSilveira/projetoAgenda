@@ -1,0 +1,1 @@
+Neste Projeto esta sendo usado o node v 16.16.0 para corrigir um erro do webpack
